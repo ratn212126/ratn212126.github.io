@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ratn Kumar Sharma | Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="fade-out">
+
+    <nav>
+        <a href="index.html" class="logo">&#8594; Ratn</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html" class="active">Contact</a>
+        </div>
+    </nav>
+
+    <main>
+        <h1 class="asym-right" style="margin-bottom: 2rem; display: flex; align-items: center; gap: 10px;">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="var(--accent-color)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="4" y1="10" x2="17" y2="10"></line>
+                <polyline points="10 4 17 10 10 16"></polyline>
+            </svg>
+         Get in Touch
+        </h1>
+        
+        <p style="margin-bottom: 3rem;" class="interactive-element asym-tilt-left">
+            I am actively seeking professional internship opportunities in Software Development, Project Management using Python and Web Development or Basic Hardware Programming Project using C. If your organization is looking for a dedicated intern, or if you require technical expertise for a collaborative project, I welcome the opportunity to discuss how I can contribute value to your team.<br><br>
+            Phone No. - 9026678700
+        </p>
+
+        <div class="contact-links interactive-element">
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ratns1110@gmail.com" target="_blank">Email</a>
+            <a href="https://github.com/ratn212126" target="_blank">GitHub</a>
+            <a href="https://linkedin.com/in/ratn-sharma" target="_blank">LinkedIn</a>
+            <a href="https://leetcode.com/ratn_sharma" target="_blank">LeetCode</a>
+        </div>
+
+        <div class="contact-container card interactive-element asym-tilt-right">
+            <form action="#" id="contactForm" onsubmit="sendEmail(event)">
+                <div class="form-group">
+                    <label for="name" style="display:block; margin-bottom:0.5rem; color:#aaa;">Name</label>
+                    <input type="text" id="name" name="name" required placeholder="Mr. Sharma">
+                </div>
+                
+                <div class="form-group">
+                    <label for="email" style="display:block; margin-bottom:0.5rem; color:#aaa;">Email</label>
+                    <input type="email" id="email" name="email" required placeholder="mister@gmail.com">
+                </div>
+                
+                <div class="form-group">
+                    <label for="message" style="display:block; margin-bottom:0.5rem; color:#aaa;">Message</label>
+                    <textarea id="message" name="message" rows="5" required placeholder="What's on your mind?"></textarea>
+                </div>
+                
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy;Ratn Kumar Sharma - 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        function sendEmail(event) {
+            event.preventDefault();
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const message = document.getElementById('message').value;
+            
+            const text = `Hi Ratn,\n\nI am ${name}.\nEmail: ${email}\n\nMessage:\n${message}`;
+            const encodedText = encodeURIComponent(text);
+            
+            const subject = encodeURIComponent('Portfolio Contact from ' + name);
+            const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=ratns1110@gmail.com&su=${subject}&body=${encodedText}`;
+            window.open(gmailUrl, '_blank');
+        }
+    </script>
+</body>
+</html>
