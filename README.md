@@ -1,4 +1,4 @@
-# Mera Portfolio
+# My Portfolio
 
 A personal portfolio website showcasing projects and professional information.
 
